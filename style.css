@@ -1,0 +1,202 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+body{
+background:#0b0f1a;
+color:white;
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+padding:20px;
+align-items:center;
+}
+
+.logo{
+font-size:22px;
+font-weight:600;
+color:#6ee7f9;
+}
+
+.menu-btn{
+font-size:24px;
+cursor:pointer;
+}
+
+/* MENU */
+
+.menu{
+display:none;
+flex-direction:column;
+padding:20px;
+background:#050814;
+}
+
+.menu a{
+text-decoration:none;
+color:#aaa;
+margin:6px 0;
+}
+
+.menu h4{
+margin-top:20px;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:60px 20px;
+}
+
+.tag{
+color:#00f5d4;
+margin-bottom:10px;
+}
+
+.hero h1{
+font-size:40px;
+margin-bottom:15px;
+}
+
+.hero span{
+background:linear-gradient(90deg,#4ade80,#60a5fa,#a78bfa);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.desc{
+color:#aaa;
+max-width:600px;
+margin:auto;
+}
+
+.buttons{
+margin-top:25px;
+}
+
+.primary{
+background:#2dd4bf;
+border:none;
+padding:14px 28px;
+border-radius:10px;
+font-size:16px;
+cursor:pointer;
+margin:5px;
+transition:0.3s;
+}
+
+.primary:hover{
+transform:scale(1.05);
+}
+
+.secondary{
+background:#111827;
+border:1px solid #333;
+color:white;
+padding:14px 28px;
+border-radius:10px;
+cursor:pointer;
+}
+
+/* STATS */
+
+.stats{
+display:flex;
+justify-content:center;
+gap:40px;
+margin-top:40px;
+}
+
+.stats h2{
+color:#2dd4bf;
+}
+
+/* FEATURES */
+
+.features{
+padding:80px 20px;
+text-align:center;
+}
+
+.subtitle{
+color:#aaa;
+margin-top:10px;
+margin-bottom:40px;
+}
+
+/* STEP BY STEP FEATURES */
+
+.feature-grid{
+display:flex;
+flex-direction:column;
+gap:25px;
+max-width:600px;
+margin:auto;
+}
+
+/* FEATURE CARDS */
+
+.card{
+background:#111827;
+padding:25px;
+border-radius:12px;
+text-align:left;
+border:1px solid #1f2937;
+
+/* floating animation */
+opacity:0;
+transform:translateY(50px);
+transition:all 0.6s ease;
+}
+
+.card.show{
+opacity:1;
+transform:translateY(0);
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+/* CTA */
+
+.cta{
+text-align:center;
+padding:70px 20px;
+}
+
+.cta span{
+color:#4ade80;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:40px 20px;
+background:#050814;
+}
+
+.footer-logo{
+font-size:22px;
+color:#6ee7f9;
+margin-bottom:10px;
+}
+
+footer p{
+color:#aaa;
+}
+
+.copyright{
+margin-top:20px;
+font-size:14px;
+}
